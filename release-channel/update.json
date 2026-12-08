@@ -1,11 +1,11 @@
 {
-    "versionName":  "1.0.1.0009",
-    "versionCode":  59,
-    "url":  "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0009/CloudPal-1.0.1.0009-android.apk",
-    "mirrorUrl":  "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0009-android.apk",
-    "apkSha256":  "739d94f910b2d1c5ffb05427305bd049364192f6c27e5f04b2c69df9abd14d0b",
-    "notes":  "网页登录后确认新增或更新账号；联通云按 UID 与手机号识别并保护已有记录；新增强制更新拦截页，优化更新检查、下载重试及安装流程。",
+    "versionName":  "1.0.1.0011",
+    "versionCode":  61,
+    "url":  "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0011/CloudPal-1.0.1.0011-android.apk",
+    "mirrorUrl":  "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0011-android.apk",
+    "apkSha256":  "ad5a6d04ce1c771c839d5c9e6c6f8a1dd27ed7c945054c26deec7f37e7e89bda",
+    "notes":  "更新检查改为后台运行：启动不再等待网络，GitHub 不可达时不再卡顿；单源 4 秒超时、整体 5 秒预算，国内 CDN 优先；同一账号（相同 uid/token）只保留一个标签，重复点击自动切回已打开的页面。",
     "publishedAt":  "2026-12-08",
     "force":  true,
-    "minSupportedVersionCode":  59
+    "minSupportedVersionCode":  61
 }
