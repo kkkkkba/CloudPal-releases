@@ -1,9 +1,11 @@
 {
-    "versionName":  "1.0.1.0008",
-    "versionCode":  58,
-    "url":  "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0008/CloudPal-1.0.1.0008-android.apk",
-    "mirrorUrl":  "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0008-android.apk",
-    "apkSha256":  "59d4864972fbb9090b052b430f7a901e9572966b6d1dce627868c00308386166",
-    "notes":  "云手机工具栏优化：返回首页与标签总览独立显示，前进后退移入更多菜单。",
-    "publishedAt":  "2026-12-02"
+    "versionName":  "1.0.1.0009",
+    "versionCode":  59,
+    "url":  "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0009/CloudPal-1.0.1.0009-android.apk",
+    "mirrorUrl":  "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0009-android.apk",
+    "apkSha256":  "739d94f910b2d1c5ffb05427305bd049364192f6c27e5f04b2c69df9abd14d0b",
+    "notes":  "网页登录后确认新增或更新账号；联通云按 UID 与手机号识别并保护已有记录；新增强制更新拦截页，优化更新检查、下载重试及安装流程。",
+    "publishedAt":  "2026-12-08",
+    "force":  true,
+    "minSupportedVersionCode":  59
 }
