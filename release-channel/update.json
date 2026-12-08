@@ -1,11 +1,11 @@
 {
-    "versionName":  "1.0.1.0011",
-    "versionCode":  61,
-    "url":  "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0011/CloudPal-1.0.1.0011-android.apk",
-    "mirrorUrl":  "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0011-android.apk",
-    "apkSha256":  "ad5a6d04ce1c771c839d5c9e6c6f8a1dd27ed7c945054c26deec7f37e7e89bda",
-    "notes":  "更新检查改为后台运行：启动不再等待网络，GitHub 不可达时不再卡顿；单源 4 秒超时、整体 5 秒预算，国内 CDN 优先；同一账号（相同 uid/token）只保留一个标签，重复点击自动切回已打开的页面。",
+    "versionName":  "1.0.1.0012",
+    "versionCode":  62,
+    "url":  "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0012/CloudPal-1.0.1.0012-android.apk",
+    "mirrorUrl":  "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0012-android.apk",
+    "apkSha256":  "270fbd682a766b4e82484af0e50243dd3e740e003221ee4ffd6c4ffdb31aa4f9",
+    "notes":  "后台检查更新不阻塞启动；命中强制更新后立即提示；同平台相同 Token 复用已有账号页面，修复连点及批量重复打开。",
     "publishedAt":  "2026-12-08",
     "force":  true,
-    "minSupportedVersionCode":  61
+    "minSupportedVersionCode":  62
 }
