@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.1.0016",
-  "versionCode": 66,
-  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0016/CloudPal-1.0.1.0016-android.apk",
-  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0016-android.apk",
-  "apkSha256": "884995e2ee9338320ac292afbbf8ebe627018d1d27b6d7368cf7d35371e67611",
-  "notes": "新增退出时保存标签页开关，退到后台立即写入轻量标签描述；联通云进入云机后自动读取画面分辨率，固定分辨率优先；分辨率几何按屏幕长边铺满并保持比例",
+  "versionName": "1.0.1.0017",
+  "versionCode": 67,
+  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0017/CloudPal-1.0.1.0017-android.apk",
+  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0017-android.apk",
+  "apkSha256": "24d842bb30955f8ba09a99f595bd97d4a68a68dfe1342ac90ae39f6a6fcbc4ae",
+  "notes": "自动保存更改语义明确：关闭后退出仍落盘；登录后提示保存账号改为全平台独立开关，可在设置与平台编辑中配置",
   "publishedAt": "2026-12-10",
   "force": true,
-  "minSupportedVersionCode": 66
+  "minSupportedVersionCode": 67
 }
