@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.1.0014",
-  "versionCode": 64,
-  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0014/CloudPal-1.0.1.0014-android.apk",
-  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0014-android.apk",
-  "apkSha256": "b3902cf94f6dab614afcf9074ee122a3e53aa86a57f54f7da40605fc329c0078",
-  "notes": "固定分辨率、标签页恢复、龙虾云未登录弹窗修复",
-  "publishedAt": "2026-12-09",
+  "versionName": "1.0.1.0015",
+  "versionCode": 65,
+  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0015/CloudPal-1.0.1.0015-android.apk",
+  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0015-android.apk",
+  "apkSha256": "4dc870b358b650f968f309b18e972bd9d92a81a4b4e47eb3d54d6ca37f21f89a",
+  "notes": "修复固定分辨率显示比例，横竖屏按屏幕方向占满",
+  "publishedAt": "2026-12-10",
   "force": true,
-  "minSupportedVersionCode": 64
+  "minSupportedVersionCode": 65
 }
