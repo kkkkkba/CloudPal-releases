@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.1.0015",
-  "versionCode": 65,
-  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0015/CloudPal-1.0.1.0015-android.apk",
-  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0015-android.apk",
-  "apkSha256": "4dc870b358b650f968f309b18e972bd9d92a81a4b4e47eb3d54d6ca37f21f89a",
-  "notes": "修复固定分辨率显示比例，横竖屏按屏幕方向占满",
+  "versionName": "1.0.1.0016",
+  "versionCode": 66,
+  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0016/CloudPal-1.0.1.0016-android.apk",
+  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0016-android.apk",
+  "apkSha256": "884995e2ee9338320ac292afbbf8ebe627018d1d27b6d7368cf7d35371e67611",
+  "notes": "新增退出时保存标签页开关，退到后台立即写入轻量标签描述；联通云进入云机后自动读取画面分辨率，固定分辨率优先；分辨率几何按屏幕长边铺满并保持比例",
   "publishedAt": "2026-12-10",
   "force": true,
-  "minSupportedVersionCode": 65
+  "minSupportedVersionCode": 66
 }
