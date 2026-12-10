@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.1.0017",
-  "versionCode": 67,
-  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0017/CloudPal-1.0.1.0017-android.apk",
-  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0017-android.apk",
-  "apkSha256": "24d842bb30955f8ba09a99f595bd97d4a68a68dfe1342ac90ae39f6a6fcbc4ae",
-  "notes": "自动保存更改语义明确：关闭后退出仍落盘；登录后提示保存账号改为全平台独立开关，可在设置与平台编辑中配置",
+  "versionName": "1.0.1.0018",
+  "versionCode": 68,
+  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0018/CloudPal-1.0.1.0018-android.apk",
+  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0018-android.apk",
+  "apkSha256": "507199cb68b19b5841e7dce7a033b878e3aac8a4317007baf4d47021e53331a9",
+  "notes": "设置页升级为分组入口与二级页面，加入返回按钮；新增统一网页留存开关，关闭后清后台重开不恢复旧标签，开启后按需恢复网址、账号和分辨率；平台提示与脚本启停双向同步，兼容旧版保存设置。",
   "publishedAt": "2026-12-10",
   "force": true,
-  "minSupportedVersionCode": 67
+  "minSupportedVersionCode": 68
 }
