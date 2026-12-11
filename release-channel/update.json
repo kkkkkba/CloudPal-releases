@@ -1,11 +1,9 @@
 {
-  "versionName": "1.0.1.0018",
-  "versionCode": 68,
-  "url": "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0018/CloudPal-1.0.1.0018-android.apk",
-  "mirrorUrl": "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0018-android.apk",
-  "apkSha256": "507199cb68b19b5841e7dce7a033b878e3aac8a4317007baf4d47021e53331a9",
-  "notes": "设置页升级为分组入口与二级页面，加入返回按钮；新增统一网页留存开关，关闭后清后台重开不恢复旧标签，开启后按需恢复网址、账号和分辨率；平台提示与脚本启停双向同步，兼容旧版保存设置。",
-  "publishedAt": "2026-12-10",
-  "force": true,
-  "minSupportedVersionCode": 68
+    "versionName":  "1.0.1.0019",
+    "versionCode":  69,
+    "url":  "https://github.com/kkkkkba/CloudPal-releases/releases/download/v1.0.1.0019/CloudPal-1.0.1.0019-android.apk",
+    "mirrorUrl":  "https://cdn.jsdelivr.net/gh/kkkkkba/CloudPal-releases@main/release-channel/CloudPal-1.0.1.0019-android.apk",
+    "apkSha256":  "0615b4f806600c9897ccf730ec1b5ab427b94d4bc1c50a2a7d083949b3f693f0",
+    "notes":  "CloudPal 1.0.1.0019",
+    "publishedAt":  "2026-12-10"
 }
